@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sealed Artifact Record</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Georgia", serif;
+    background: radial-gradient(circle at center, #1a0000, #000000 80%);
+    color: #e8e0d0;
+    overflow-x: hidden;
+}
+
+/* Background glow effect */
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(179,0,0,0.2), transparent 70%);
+    animation: pulse 4s infinite;
+    z-index: -1;
+}
+
+@keyframes pulse {
+    0% {opacity: 0.3;}
+    50% {opacity: 0.6;}
+    100% {opacity: 0.3;}
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 40px;
+    border-bottom: 2px solid #8b0000;
+}
+
+h1 {
+    color: #ff1a1a;
+    font-size: 42px;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+.subtitle {
+    font-style: italic;
+    color: #aaa;
+}
+
+/* Main container */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Sections */
+.box {
+    background: rgba(40, 0, 0, 0.7);
+    padding: 20px;
+    margin: 25px 0;
+    border-left: 5px solid #b30000;
+    border-radius: 6px;
+    box-shadow: 0 0 15px rgba(139,0,0,0.6);
+    transition: 0.3s;
+}
+
+.box:hover {
+    box-shadow: 0 0 25px rgba(255,0,0,0.8);
+}
+
+/* Titles */
+h2 {
+    color: #ff4d4d;
+    border-bottom: 1px solid #8b0000;
+    padding-bottom: 5px;
+}
+
+/* Warning box */
+.warning {
+    text-align: center;
+    font-size: 18px;
+    background: #1a0000;
+    border: 2px solid #ff0000;
+    color: #ff4d4d;
+    font-weight: bold;
+}
+
+/* Artifact visual */
+.artifact {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.artifact img {
+    width: 250px;
+    filter: drop-shadow(0 0 20px red);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+    font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>SEALED CURSED OBJECT</h1>
+    <p class="subtitle">Archive Classification: Special Grade</p>
+</header>
+
+<div class="container">
+
+<div class="artifact">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Placeholder_view_vector.svg/512px-Placeholder_view_vector.svg.png">
+<p><i>Recovered Remains — Ryomen Sukuna</i></p>
+</div>
+
+<div class="box">
+<h2>Identification</h2>
+<p>
+Designated as one of the twenty preserved remains of Ryomen Sukuna, 
+the entity historically recognized as the King of Curses.
+</p>
+</div>
+
+<div class="box">
+<h2>Origin Record</h2>
+<p>
+Dating back over a millennium to the Heian Era, this object persists as a fragment 
+of Sukuna’s divided body. Despite complete physical destruction, the cursed essence 
+remains intact within each finger.
+</p>
+</div>
+
+<div class="box">
+<h2>Observed Properties</h2>
+<ul>
+<li>Constant emission of cursed energy</li>
+<li>Attracts hostile cursed entities</li>
+<li>Resonates with compatible vessels</li>
+<li>Energy levels increase upon consumption</li>
+</ul>
+</div>
+
+<div class="box">
+<h2>Containment Notes</h2>
+<p>
+Direct interaction is strictly prohibited.  
+All specimens must remain sealed under reinforced spiritual barriers.  
+Failure to maintain containment may result in large-scale curse manifestation.
+</p>
+</div>
+
+<div class="box warning">
+⚠️ CLASSIFIED THREAT LEVEL: EXTREME ⚠️  
+UNAUTHORIZED CONTACT WILL RESULT IN TERMINATION
+</div>
+
+</div>
+
+<footer>
+Jujutsu Archive — Restricted Access
+</footer>
+
+</body>
+</html>
